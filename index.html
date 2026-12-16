@@ -130,4 +130,4 @@ function quiz(type){startPractice(({ritmo:'figuras',escala:'intervalos',acorde:'
 $('makePlan').onclick=()=>{let g=$('goal').value,l=$('level').value;$('plan').innerHTML='<b>Plano sugerido · '+g+'</b><ol><li>10 min: postura, instrumento e reconhecimento das notas.</li><li>10 min: exercício prático de ritmo e coordenação.</li><li>10 min: tocar uma melodia simples e repetir devagar.</li><li>5 min: registrar o que aprendeu e revisar.</li></ol><p>Seu nível atual: '+l+'. Pratique 4 a 5 dias por semana e aumente a dificuldade gradualmente.</p>'};
 $('reverb').oninput=e=>{if(ac){let v=Number(e.target.value)/100;/* reservado para o barramento de efeitos */}};$('delay').oninput=e=>{};$('filter').oninput=e=>{};
 if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
-</script></body></html>
+</script><script src="./assets/studio-pro.js" defer></script></body></html>
