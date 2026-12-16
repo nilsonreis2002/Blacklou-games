@@ -57,7 +57,7 @@ body{background:linear-gradient(180deg,#edf4fa 0,#f7f8fc 340px,#f5f7fb 100%);col
 .staff-note{position:absolute;font:32px Georgia;color:#243c57;line-height:1;transform:translate(-50%,-50%)}
 @media(max-width:800px){.side{background:#fff}.nav button.active{box-shadow:inset 0 3px var(--cyan)}.practice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.main{padding-top:14px}}
 @media(max-width:430px){.practice-grid{grid-template-columns:1fr 1fr}.practice-card{padding:13px;min-height:132px}.practice-card strong{font-size:13px}.practice-card small{font-size:11px}}
-</style></head>
+</style><link rel="stylesheet" href="./assets/learning-pro.css"></head>
 <body><a href="#conteudo" class="skiplink">Pular para o conteúdo</a><div class="shell"><aside class="side"><div class="brand"><img src="./assets/logo-horizontal.svg" alt="Partitura Interativa"></div><div class="navlabel">APRENDER E CRIAR</div><nav class="nav" id="nav">
 <button class="active" data-view="inicio"><span class="ico">⌂</span>Início</button><button data-view="instrumentos"><span class="ico">♬</span>Instrumentos</button><button data-view="escola"><span class="ico">▤</span>Aprender</button><button data-view="estudio"><span class="ico">▦</span>Compor</button><button data-view="eletronica"><span class="ico">◉</span>Eletrônica</button><button data-view="partitura"><span class="ico">𝄞</span>Partituras</button><button data-view="professor"><span class="ico">✦</span>Professor IA</button>
 </nav><div class="sidefoot">Música para todos.<br>Aprenda no seu ritmo e crie sem limites.</div></aside>
@@ -130,4 +130,4 @@ function quiz(type){startPractice(({ritmo:'figuras',escala:'intervalos',acorde:'
 $('makePlan').onclick=()=>{let g=$('goal').value,l=$('level').value;$('plan').innerHTML='<b>Plano sugerido · '+g+'</b><ol><li>10 min: postura, instrumento e reconhecimento das notas.</li><li>10 min: exercício prático de ritmo e coordenação.</li><li>10 min: tocar uma melodia simples e repetir devagar.</li><li>5 min: registrar o que aprendeu e revisar.</li></ol><p>Seu nível atual: '+l+'. Pratique 4 a 5 dias por semana e aumente a dificuldade gradualmente.</p>'};
 $('reverb').oninput=e=>{if(ac){let v=Number(e.target.value)/100;/* reservado para o barramento de efeitos */}};$('delay').oninput=e=>{};$('filter').oninput=e=>{};
 if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
-</script><script src="./assets/studio-pro.js" defer></script></body></html>
+</script><script src="./assets/studio-pro.js" defer></script><script src="./assets/learning-pro.js"></script></body></html>
