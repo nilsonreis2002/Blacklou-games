@@ -1,15 +1,1 @@
-{
-  "id": "./games/blacklou-legend/index.html",
-  "name": "BLACKLOUT PANTHER",
-  "short_name": "Blacklout",
-  "description": "Aventura de ação 3D da pantera guardiã de Noctara.",
-  "lang": "pt-BR",
-  "start_url": "./games/blacklou-legend/index.html",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "landscape",
-  "background_color": "#050706",
-  "theme_color": "#aaff19",
-  "categories": ["games", "entertainment"],
-  "icons": [{"src":"assets/blacklou-app-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
-}
+{"name":"Partitura Interativa","short_name":"Partitura","start_url":"./","display":"standalone","background_color":"#0c1019","theme_color":"#10131d","description":"Aprenda música, toque instrumentos e componha."}
